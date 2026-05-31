@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>LeetCode Sync</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+
+    <h2>LeetCode Sync</h2>
+
+    <input
+        id="token"
+        type="password"
+        placeholder="GitHub Personal Access Token">
+
+    <input
+        id="repo"
+        type="text"
+        placeholder="Repository Name">
+
+
+    <input
+    id="difficulty"
+    placeholder="Difficulty"
+    readonly>
+
+    <input
+    id="generatedFilename"
+    placeholder="Generated Filename"
+    readonly>
+
+    <textarea
+        id="content"
+        placeholder="File Content"></textarea>
+
+    <button id="uploadBtn">
+        Upload To GitHub
+    </button>
+
+    <p id="status"></p>
+
+    <script src="popup.js"></script>
+
+</body>
+
+</html>
