@@ -10,15 +10,6 @@ A Chrome Extension that extracts your LeetCode solution and uploads it to GitHub
 - Stores GitHub token locally
 - Uploads solutions directly to GitHub
 
-## Screenshots
-
-![alt text](image.png)![alt text](image-1.png)![alt text](image-2.png)
-
-- Popup UI
-- Successful upload
-- Problem detection
-- GitHub repository result
-
 ## Installation
 
 1. Open `chrome://extensions`
