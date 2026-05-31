@@ -1,4 +1,4 @@
-# LeetCode Sync
+# L2G Leetcode to Github
 
 A Chrome Extension that extracts your LeetCode solution and uploads it to GitHub.
 
